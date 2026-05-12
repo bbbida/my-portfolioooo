@@ -1,0 +1,12 @@
+{
+  "name": "backend-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "cd ../frontend && npm install && npm run build",
+    "start": "node dist/.next/standalone/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

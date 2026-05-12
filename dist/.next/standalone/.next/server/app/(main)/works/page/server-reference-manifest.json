@@ -1,0 +1,29 @@
+{
+  "node": {
+    "60a47b0cd15dee3ae7b60ac943a0f74e06ab2ab234": {
+      "workers": {
+        "app/(main)/works/page": {
+          "moduleId": 42252,
+          "async": false,
+          "exportedName": "createWork",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "createWork",
+      "filename": "app/actions.ts"
+    },
+    "603eba7470174683a20770e4e68d06265549973040": {
+      "workers": {
+        "app/(main)/works/page": {
+          "moduleId": 42252,
+          "async": false,
+          "exportedName": "deleteWork",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "deleteWork",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

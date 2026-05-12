@@ -1,0 +1,10 @@
+{
+  "/(main)/page": "/",
+  "/(main)/process/page": "/process",
+  "/(main)/profile/page": "/profile",
+  "/(main)/works/page": "/works",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/chat/route": "/api/chat",
+  "/api/upload/route": "/api/upload"
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "600ea7b609c770e899059e93ad7617d28274ed9360": {
+      "workers": {
+        "app/(main)/profile/page": {
+          "moduleId": 485,
+          "async": false,
+          "exportedName": "updateProfile",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "updateProfile",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}
