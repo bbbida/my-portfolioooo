@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Frontend build is handled from the root project.');\"",
+    "start": "node server.js",
     "lint": "eslint ."
   },
   "dependencies": {
