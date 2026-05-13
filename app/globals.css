@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Pink tones based on reference photos */
+  --background: #FFE0E5;
+  --foreground: #333333;
+  --card: #FFFFFF;
+  --card-foreground: #333333;
+  --popover: #FFFFFF;
+  --popover-foreground: #333333;
+  
+  /* Primary: Pink from 2.jpg #DE869E */
+  --primary: #DE869E;
+  --primary-foreground: #FFFFFF;
+  
+  /* Secondary: Light pink from 3.jpg #FFE0E5 */
+  --secondary: #FFE0E5;
+  --secondary-foreground: #333333;
+  
+  /* Muted: Another pink #FECBD2 */
+  --muted: #FECBD2;
+  --muted-foreground: #666666;
+  
+  /* Accent: slightly darker */
+  --accent: #FECBD2;
+  --accent-foreground: #333333;
+  
+  --destructive: #FF6B6B;
+  --destructive-foreground: #FFFFFF;
+  
+  /* Borders */
+  --border: #DE869E;
+  --input: #DE869E;
+  --ring: #DE869E;
+  
+  /* Charts */
+  --chart-1: #DE869E;
+  --chart-2: #FFE0E5;
+  --chart-3: #FECBD2;
+  --chart-4: #FFB3BA;
+  --chart-5: #FFDFBA;
+  
+  --radius: 1.5rem;
+  
+  --sidebar: #FFE0E5;
+  --sidebar-foreground: #333333;
+  --sidebar-primary: #DE869E;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #FFE0E5;
+  --sidebar-accent-foreground: #333333;
+  --sidebar-border: #DE869E;
+  --sidebar-ring: #DE869E;
+}
+
+.dark {
+  --background: #2D1B2D;
+  --foreground: #FFE0E5;
+  --card: #3D2B3D;
+  --card-foreground: #FFE0E5;
+  --popover: #3D2B3D;
+  --popover-foreground: #FFE0E5;
+  --primary: #DE869E;
+  --primary-foreground: #2D1B2D;
+  --secondary: #FFE0E5;
+  --secondary-foreground: #2D1B2D;
+  --muted: #FECBD2;
+  --muted-foreground: #CCCCCC;
+  --accent: #FECBD2;
+  --accent-foreground: #2D1B2D;
+  --destructive: #FF6B6B;
+  --destructive-foreground: #FFE0E5;
+  --border: #DE869E;
+  --input: #DE869E;
+  --ring: #DE869E;
+  --chart-1: #DE869E;
+  --chart-2: #FFE0E5;
+  --chart-3: #FECBD2;
+  --chart-4: #FFB3BA;
+  --chart-5: #FFDFBA;
+  --sidebar: #2D1B2D;
+  --sidebar-foreground: #FFE0E5;
+  --sidebar-primary: #DE869E;
+  --sidebar-primary-foreground: #2D1B2D;
+  --sidebar-accent: #FFE0E5;
+  --sidebar-accent-foreground: #2D1B2D;
+  --sidebar-border: #DE869E;
+  --sidebar-ring: #DE869E;
+}
+
+@theme inline {
+  --font-sans: 'Noto Sans KR', 'Geist', 'Geist Fallback', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background min-h-screen text-foreground bg-fixed;
+  }
+}
+
+/* 스크롤바 스타일링 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+  opacity: 0.7;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 1;
+}
